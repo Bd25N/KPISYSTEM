@@ -1,0 +1,102 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Lenovo\\source\\repos\\KPISYSTEM\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{EE879F9C-54B8-8D5D-8F88-732FA5A7F499}|KPISYSTEM\\KPISYSTEM.csproj|c:\\users\\lenovo\\source\\repos\\kpisystem\\kpisystem\\views\\shared\\_header.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{EE879F9C-54B8-8D5D-8F88-732FA5A7F499}|KPISYSTEM\\KPISYSTEM.csproj|solutionrelative:kpisystem\\views\\shared\\_header.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EE879F9C-54B8-8D5D-8F88-732FA5A7F499}|KPISYSTEM\\KPISYSTEM.csproj|c:\\users\\lenovo\\source\\repos\\kpisystem\\kpisystem\\views\\shared\\_footer.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{EE879F9C-54B8-8D5D-8F88-732FA5A7F499}|KPISYSTEM\\KPISYSTEM.csproj|solutionrelative:kpisystem\\views\\shared\\_footer.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EE879F9C-54B8-8D5D-8F88-732FA5A7F499}|KPISYSTEM\\KPISYSTEM.csproj|c:\\users\\lenovo\\source\\repos\\kpisystem\\kpisystem\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{EE879F9C-54B8-8D5D-8F88-732FA5A7F499}|KPISYSTEM\\KPISYSTEM.csproj|solutionrelative:kpisystem\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EE879F9C-54B8-8D5D-8F88-732FA5A7F499}|KPISYSTEM\\KPISYSTEM.csproj|c:\\users\\lenovo\\source\\repos\\kpisystem\\kpisystem\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{EE879F9C-54B8-8D5D-8F88-732FA5A7F499}|KPISYSTEM\\KPISYSTEM.csproj|solutionrelative:kpisystem\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EE879F9C-54B8-8D5D-8F88-732FA5A7F499}|KPISYSTEM\\KPISYSTEM.csproj|c:\\users\\lenovo\\source\\repos\\kpisystem\\kpisystem\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{EE879F9C-54B8-8D5D-8F88-732FA5A7F499}|KPISYSTEM\\KPISYSTEM.csproj|solutionrelative:kpisystem\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "_Header.cshtml",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\KPISYSTEM\\KPISYSTEM\\Views\\Shared\\_Header.cshtml",
+              "RelativeDocumentMoniker": "KPISYSTEM\\Views\\Shared\\_Header.cshtml",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\KPISYSTEM\\KPISYSTEM\\Views\\Shared\\_Header.cshtml",
+              "RelativeToolTip": "KPISYSTEM\\Views\\Shared\\_Header.cshtml",
+              "ViewState": "AgIAAFcAAAAAAAAAAAAAAGsAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-27T14:52:19.775Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "_Footer.cshtml",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\KPISYSTEM\\KPISYSTEM\\Views\\Shared\\_Footer.cshtml",
+              "RelativeDocumentMoniker": "KPISYSTEM\\Views\\Shared\\_Footer.cshtml",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\KPISYSTEM\\KPISYSTEM\\Views\\Shared\\_Footer.cshtml",
+              "RelativeToolTip": "KPISYSTEM\\Views\\Shared\\_Footer.cshtml",
+              "ViewState": "AgIAAI0AAAAAAAAAAAAAACwAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-27T14:47:18.497Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\KPISYSTEM\\KPISYSTEM\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "KPISYSTEM\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\KPISYSTEM\\KPISYSTEM\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "KPISYSTEM\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAABnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-27T14:46:35.453Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "_ViewImports.cshtml",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\KPISYSTEM\\KPISYSTEM\\Views\\_ViewImports.cshtml",
+              "RelativeDocumentMoniker": "KPISYSTEM\\Views\\_ViewImports.cshtml",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\KPISYSTEM\\KPISYSTEM\\Views\\_ViewImports.cshtml",
+              "RelativeToolTip": "KPISYSTEM\\Views\\_ViewImports.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-27T14:45:51.355Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "_ViewStart.cshtml",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\KPISYSTEM\\KPISYSTEM\\Views\\_ViewStart.cshtml",
+              "RelativeDocumentMoniker": "KPISYSTEM\\Views\\_ViewStart.cshtml",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\KPISYSTEM\\KPISYSTEM\\Views\\_ViewStart.cshtml",
+              "RelativeToolTip": "KPISYSTEM\\Views\\_ViewStart.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-27T14:45:23.452Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
